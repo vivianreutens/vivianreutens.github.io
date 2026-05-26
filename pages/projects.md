@@ -1,5 +1,5 @@
 ---
-title: "Projects"
+title: "projects"
 permalink: "/projects/"
 layout: page
 ---
@@ -20,11 +20,10 @@ layout: page
 }
 </style>
 
-## <a href="/comparativepolitics/">Fall 2025: Comparative Politics Interactive Map - Duverger's Law</a>
+### <a href="/comparativepolitics/">Fall 2025: Comparative Politics Interactive Map - Duverger's Law</a>
 
 
-
-## Summer 2025: Public Service Summer Institute Fellow
+### Summer 2025: Public Service Summer Institute Fellow
 
 Supported **Thrive by Design** in collecting data on Black women's mental and physical health for grant applications, and in developing a targeted advertising strategy for Black women ages 28–50.
 

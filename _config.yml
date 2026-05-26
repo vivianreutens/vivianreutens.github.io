@@ -16,9 +16,9 @@ show_siblings: false            # show prev/next links
 # Menu                          # for available icons see https://fontawesome.com/v5/icons/
 
 navigation:                     # accepts {file, title, url, icon, sidebaricon}
-  - {title: "Writing", file: "writing.md", sidebaricon: pencil}
-  - {title: "Projects", file: "projects.md", sidebaricon: briefcase}
-  - {title: "Recs", file: "bookrecs.md", sidebaricon: books}
+  - {title: "writing", file: "writing.md", sidebaricon: pencil}
+  - {title: "projects", file: "projects.md", sidebaricon: briefcase}
+  - {title: "recs", file: "recs.md", sidebaricon: books}
 
 external:
   - {title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/vivian-reutens/"}
