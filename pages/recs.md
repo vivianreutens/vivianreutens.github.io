@@ -5,6 +5,7 @@ layout: page
 ---
 
 ### nonfiction
+- [*Know My Name*](https://chanel-miller.com/) by Chanel Miller
 - [*Vector: A Surprising Story of Space, Time, and Mathematical Transformation*](https://press.uchicago.edu/ucp/books/book/chicago/V/bo213793784.html) by Robin Arianrhod
 - [*One and All: The Logic of Chinese Sovereignty*](https://www.sup.org/books/asian-studies/one-and-all) by Pang Laik Wan
 - [*The Emperor of All Maladies: A Biography of Cancer*](https://siddharthamukherjee.com/the-emperor-of-all-maladies/) by Siddartha Mukherjee
