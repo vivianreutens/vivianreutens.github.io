@@ -4,6 +4,11 @@ permalink: "/writing/"
 mathjax: true
 layout: page
 ---
+### Alliance for Civic Engagement (2026-)
+Summer 2026 (Tech Policy Team):
+- Forthcoming: Approaches to Automated Decision-Making in Government Administration
+- [Unpacking A.B. 2564: California’s Effort to Take On Surveillance Pricing (Again)](https://ace-usa.org/blog/research/research-technology/unpacking-a-b-2564-californias-effort-to-take-on-surveillance-pricing-again/)
+
 ### PETAL (2026-)
 May 2026: 
 - A collection of articles on the 2026 Democratic primary in NY Assembly District 66, featuring interviews with candidates:

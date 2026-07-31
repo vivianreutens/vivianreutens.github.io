@@ -20,6 +20,10 @@ layout: page
 }
 </style>
 
+### Summer 2026: American Bar Foundation
+As a Summer Undergraduate Reseach Fellow, I worked on the project *Modernizing Tax Administration with Predictive Algorithms* under the supervision of Professor Jacob Goldin and Dr. Evelyn Smith in collaboration with Stanford RegLab. [Presentation](/stuff%20included/abf_final_prez.mp4).
+
+
 ### <a href="/comparativepolitics/">Fall 2025: Comparative Politics Interactive Map - Duverger's Law</a>
 
 
