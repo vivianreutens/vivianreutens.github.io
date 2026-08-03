@@ -21,16 +21,22 @@ layout: page
 </style>
 
 ### Summer 2026: American Bar Foundation
-As a Summer Undergraduate Reseach Fellow, I worked on the project *Modernizing Tax Administration with Predictive Algorithms* under the supervision of Professor Jacob Goldin and Dr. Evelyn Smith in collaboration with Stanford RegLab. [Presentation](/stuff%20included/abf_final_prez.mp4).
+As a Summer Undergraduate Reseach Fellow, I worked on the project *Modernizing Tax Administration with Predictive Algorithms* under the supervision of Professor Jacob Goldin and Dr. Evelyn Smith in collaboration with Stanford RegLab.
+<details>
+<video controls width="100%" style="border-radius: 8px; margin-top: 0.5em;" poster="/stuff%20included/images/abf_thumbnail.png">
+  <source src="/stuff%20included/abf_final_prez.mp4" type="video/mp4">
+</video>
+</details>
 
-
-### <a href="/comparativepolitics/">Fall 2025: Comparative Politics Interactive Map - Duverger's Law</a>
-
+### Fall 2025: Comparative Politics
+<details>
+<a href="/comparativepolitics/"> An interactive map investigating Duverger's Law that served as my final for Comparative Politics.</a>
+</details>
 
 ### Summer 2025: Public Service Summer Institute Fellow
 
 Supported **Thrive by Design** in collecting data on Black women's mental and physical health for grant applications, and in developing a targeted advertising strategy for Black women ages 28–50.
-
+<details>
 - Researched the impact of mental health challenges and common barriers to seeking help on Black women's physical health outcomes and daily functioning.
 - Conducted market research on the health and wellness industry and Black women's attitudes towards it.
 - Used Python and R to collect, analyze, and visualize data from Statista, NSDUH, GSS, and NHIS datasets.
@@ -57,3 +63,4 @@ Supported **Thrive by Design** in collecting data on Black women's mental and ph
   </a>
 
 </div>
+</details>
