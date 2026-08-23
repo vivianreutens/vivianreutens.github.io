@@ -5,6 +5,7 @@ I am a Presidential Honors Scholar at NYU ('28) pursuing a dual major in Economi
 <div style="margin-left: 3rem;">
 - Co-Founder and President of [PETAL](https://petalnyu.github.io/petal-nyu/), a tech policy/law/ethics club.
 - Tech Policy Fellow at the [Alliance for Civic Engagement](https://ace-usa.org/).
+- Research Assistant at the [Center for Social Media, AI, and Politics](https://csmapnyu.org/). 
 - Coordinator for [Give Where You Live](https://www.nyu.edu/students/getting-involved/leadership-and-service/volunteer-service/give-where-you-live.html)
 - Head Dining Hall Coordinator for [Two Birds One Stone](https://www.instagram.com/twobirdsonestonenyu/)
 </div>
