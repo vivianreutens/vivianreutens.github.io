@@ -19,8 +19,11 @@ layout: page
 ### cookbooks
 - [*The Perfect Loaf*](https://www.theperfectloaf.com/cookbooks/) by Maurizio Leo
 
-### papers
+### papers/misc
 - PJ Lamberson and Scott E. Page, “Tipping Points,” *Quarterly Journal of Political Science*, 2012, 7:175—208.
+- [Mohini Bariya, "Duality in Optimization: A Visual Tutorial." 2026.](https://arxiv.org/abs/2609.23751)
+- [K.C. Border's Convex Analysis and Economic Theory Notes](https://healy.econ.ohio-state.edu/kcb/Ec181/)
+- *Linear and Nonlinear Functional Analysis with Applications, Second Edition* by Philippe G. Ciarlet
 
 ### tv shows
 - [*The Pitt* (2025-)](https://www.imdb.com/title/tt31938062/) 

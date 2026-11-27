@@ -5,8 +5,7 @@ mathjax: true
 layout: page
 ---
 ### Alliance for Civic Engagement (2026-)
-Summer 2026 (Tech Policy Team):
-- Forthcoming: Approaches to Automated Decision-Making in Government Administration
+- [The Algorithm Will See You Now: Understanding Automated Decision-Making in Government](https://ace-usa.org/blog/research/research-technology/the-algorithm-will-see-you-now-understanding-automated-decision-making-in-government/)
 - [Unpacking A.B. 2564: California’s Effort to Take On Surveillance Pricing (Again)](https://ace-usa.org/blog/research/research-technology/unpacking-a-b-2564-californias-effort-to-take-on-surveillance-pricing-again/)
 
 ### PETAL (2026-)
@@ -27,7 +26,7 @@ My first forays into tech policy as an undergrad!
 
 - Spring 2025 - [Ctrl + Alt + Del: The Incomplete Promise of E-Government](https://www.nyusternedg.org/journalism/249e6o4gpa6vgubji3fll40ygclhtl) 
   - Note: this was written in Spring 2025, but was only published online by the club in Fall 2025.
-- Fall 2024 - [The Technological and Regulatory AI Divide: Determining Who Benefits from an AI Summer](https://www.nyusternedg.org/editorial/the-technological-and-regulatory-ai-divide-determining-who-benefits-from-an-ai-summer)
+- Fall 2024 - [The Technological and Regulatory AI Divide: Determining Who Benefits from an AI Summer](https://www.nyusternedg.org/journalism/the-technological-and-regulatory-ai-divide-determining-who-benefits-from-an-ai-summer)
 
 <small>flowers displayed: california poppy, western yarrow, lupine.</small>
 <details style="font-size: 0.85em;">
