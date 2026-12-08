@@ -4,7 +4,12 @@ permalink: "/writing/"
 mathjax: true
 layout: page
 ---
+### NYU Center for Tech Policy (2026-)
+- [State Technology Policy Report 2026](https://techpolicynyu.org/wp-content/uploads/2026/12/2026_CTP_state-tech-policy-report.pdf)
+  - Wrote the cryptocurrency and algorithmic pricing sections.  
+
 ### Alliance for Civic Engagement (2026-)
+- [A Lack of CLARITY: The State of Federal Crypto Legislation](https://ace-usa.org/blog/research/research-technology/a-lack-of-clarity-the-state-of-federal-crypto-legislation/)
 - [The Algorithm Will See You Now: Understanding Automated Decision-Making in Government](https://ace-usa.org/blog/research/research-technology/the-algorithm-will-see-you-now-understanding-automated-decision-making-in-government/)
 - [Unpacking A.B. 2564: California’s Effort to Take On Surveillance Pricing (Again)](https://ace-usa.org/blog/research/research-technology/unpacking-a-b-2564-californias-effort-to-take-on-surveillance-pricing-again/)
 
